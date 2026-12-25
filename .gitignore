@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+logs/
+ckpt/*
+!ckpt/add50.pt
+*.jsonl
